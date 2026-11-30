@@ -482,17 +482,17 @@
     "java-runtime-epsilon": [
       {
         "availability": {
-          "group": 6030,
+          "group": 1741,
           "progress": 100
         },
         "manifest": {
-          "sha1": "b374544c680d965fb5535977d7cb04c6befe1930",
-          "size": 152664,
-          "url": "https://piston-meta.mojang.com/v1/packages/b374544c680d965fb5535977d7cb04c6befe1930/manifest.json"
+          "sha1": "d441e0e6d05f3cb87d3c522fa257734ea3c4260c",
+          "size": 152710,
+          "url": "https://piston-meta.mojang.com/v1/packages/d441e0e6d05f3cb87d3c522fa257734ea3c4260c/manifest.json"
         },
         "version": {
-          "name": "25.0.1",
-          "released": "2025-12-10T14:14:17+00:00"
+          "name": "25.0.5.1-1",
+          "released": "2026-11-30T11:53:57+00:00"
         }
       }
     ],
