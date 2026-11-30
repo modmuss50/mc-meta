@@ -64,17 +64,17 @@
     "java-runtime-epsilon": [
       {
         "availability": {
-          "group": 6884,
+          "group": 7359,
           "progress": 100
         },
         "manifest": {
-          "sha1": "0c16f58e591e144625a6d30a64e9314897f73a29",
-          "size": 88105,
-          "url": "https://piston-meta.mojang.com/v1/packages/0c16f58e591e144625a6d30a64e9314897f73a29/manifest.json"
+          "sha1": "1542ae0944a9b62cf4333cb1b70df183f8296953",
+          "size": 88648,
+          "url": "https://piston-meta.mojang.com/v1/packages/1542ae0944a9b62cf4333cb1b70df183f8296953/manifest.json"
         },
         "version": {
-          "name": "25.0.5.1",
-          "released": "2026-11-18T13:23:17+00:00"
+          "name": "25.0.5.1-1",
+          "released": "2026-11-30T11:46:39+00:00"
         }
       }
     ],
@@ -212,17 +212,17 @@
     "java-runtime-epsilon": [
       {
         "availability": {
-          "group": 2459,
+          "group": 2914,
           "progress": 100
         },
         "manifest": {
-          "sha1": "3a0ddc4b12728e3bcb51286d68323aa1e5037727",
-          "size": 102285,
-          "url": "https://piston-meta.mojang.com/v1/packages/3a0ddc4b12728e3bcb51286d68323aa1e5037727/manifest.json"
+          "sha1": "799068cf4c2e1bc3a03d079f38c0c682a46485c9",
+          "size": 97560,
+          "url": "https://piston-meta.mojang.com/v1/packages/799068cf4c2e1bc3a03d079f38c0c682a46485c9/manifest.json"
         },
         "version": {
-          "name": "25.0.5.1",
-          "released": "2026-11-18T13:29:46+00:00"
+          "name": "25.0.5.1-1",
+          "released": "2026-11-30T11:49:56+00:00"
         }
       }
     ],
@@ -302,17 +302,17 @@
     "java-runtime-epsilon": [
       {
         "availability": {
-          "group": 8833,
+          "group": 9544,
           "progress": 100
         },
         "manifest": {
-          "sha1": "83b9c5e9c90af73b405b14e937f56ad7e9f23751",
-          "size": 103397,
-          "url": "https://piston-meta.mojang.com/v1/packages/83b9c5e9c90af73b405b14e937f56ad7e9f23751/manifest.json"
+          "sha1": "7909f134e5a6df0e7a42d57d5b77dd6155e251db",
+          "size": 98465,
+          "url": "https://piston-meta.mojang.com/v1/packages/7909f134e5a6df0e7a42d57d5b77dd6155e251db/manifest.json"
         },
         "version": {
-          "name": "25.0.5.1",
-          "released": "2026-11-18T13:30:53+00:00"
+          "name": "25.0.5.1-1",
+          "released": "2026-11-30T11:48:45+00:00"
         }
       }
     ],
@@ -376,17 +376,17 @@
     "java-runtime-epsilon": [
       {
         "availability": {
-          "group": 8012,
+          "group": 9003,
           "progress": 100
         },
         "manifest": {
-          "sha1": "3f0593d019d72bb47805f9e0f07b850cec398afa",
-          "size": 130191,
-          "url": "https://piston-meta.mojang.com/v1/packages/3f0593d019d72bb47805f9e0f07b850cec398afa/manifest.json"
+          "sha1": "f2d67b7ee2979a99a7310a9fb262dfb915931b14",
+          "size": 130231,
+          "url": "https://piston-meta.mojang.com/v1/packages/f2d67b7ee2979a99a7310a9fb262dfb915931b14/manifest.json"
         },
         "version": {
-          "name": "25.0.0",
-          "released": "2025-12-10T14:21:40+00:00"
+          "name": "25.0.5.1-1",
+          "released": "2026-11-30T11:51:50+00:00"
         }
       }
     ],
