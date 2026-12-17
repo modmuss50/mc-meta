@@ -221,26 +221,26 @@
   },
   "assetIndex": {
     "id": "36",
-    "sha1": "9d2dac093022146e1b00fcf43366ead3177b0c3d",
+    "sha1": "0ce67b61b37acccf33b9851b92095c2b8343f9a9",
     "size": 626816,
-    "totalSize": 485393294,
-    "url": "https://piston-meta.mojang.com/v1/packages/9d2dac093022146e1b00fcf43366ead3177b0c3d/36.json"
+    "totalSize": 485393412,
+    "url": "https://piston-meta.mojang.com/v1/packages/0ce67b61b37acccf33b9851b92095c2b8343f9a9/36.json"
   },
   "assets": "36",
   "complianceLevel": 1,
   "downloads": {
     "client": {
-      "sha1": "13bc3d16faa41e4a3447116f1c1f536b22a538b9",
-      "size": 42629594,
-      "url": "https://piston-data.mojang.com/v1/objects/13bc3d16faa41e4a3447116f1c1f536b22a538b9/client.jar"
+      "sha1": "c51ee711a01fe08367403248f57ab6be85b372ac",
+      "size": 42629497,
+      "url": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar"
     },
     "server": {
-      "sha1": "a578f59b371ed00ae01fb0e32b64928e2339b673",
-      "size": 64187731,
-      "url": "https://piston-data.mojang.com/v1/objects/a578f59b371ed00ae01fb0e32b64928e2339b673/server.jar"
+      "sha1": "20079a472e74225dc17f924ae69eb7710b372f58",
+      "size": 64187408,
+      "url": "https://piston-data.mojang.com/v1/objects/20079a472e74225dc17f924ae69eb7710b372f58/server.jar"
     }
   },
-  "id": "26.4.1-rc-4",
+  "id": "26.4.1",
   "javaVersion": {
     "component": "java-runtime-epsilon",
     "majorVersion": 25
@@ -2014,7 +2014,7 @@
   },
   "mainClass": "net.minecraft.client.main.Main",
   "minimumLauncherVersion": 21,
-  "releaseTime": "2026-12-16T13:12:00+00:00",
-  "time": "2026-12-16T13:12:00+00:00",
-  "type": "snapshot"
+  "releaseTime": "2026-12-17T14:36:40+00:00",
+  "time": "2026-12-17T14:36:40+00:00",
+  "type": "release"
 }
